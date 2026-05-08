@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Typing Game</title>
+
+<style>
+body {
+    font-family: Arial;
+    background: #111;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.screen { text-align: center; }
+
+input {
+    padding: 8px;
+    margin: 5px;
+}
+
+button {
+    padding: 8px;
+    margin: 5px;
+    cursor: pointer;
+}
+
+#game {
+    display: none;
+}
+
+#word {
+    font-size: 40px;
+    margin: 20px;
+}
+
+#score {
+    color: #00ff88;
+}
+</style>
+</head>
+
+<body>
+
+<!-- LOGIN -->
+<div id="auth" class="screen">
+    <h1>Login / Register</h1>
+
+    <input id="user" placeholder="Username"><br>
+    <input id="pass" type="password" placeholder="Password"><br>
+
+    <button onclick="register()">Create Account</button>
+    <button onclick="login()">Login</button>
+
+    <p id="msg"></p>
+</div>
+
+<!-- GAME -->
+<div id="game" class="screen">
+
+    <h1>Typing Game</h1>
+
+    <div>Score: <span id="score">0</span></div>
+
+    <div id="word">Loading...</div>
+
+    <input id="input" placeholder="Type here">
+
+    <div id="result"></div>
+
+    <!-- 🛒 SHOP BUTTON (ADDED) -->
+    <button onclick="buyBackground()">Buy Beach Background (500)</button>
+
+    <button onclick="logout()">Logout</button>
+
+</div>
+
+<script src="auth.js"></script>
+<script src="game.js"></script>
+
+</body>
+</html>
